@@ -67,7 +67,7 @@
             opacity: 0;
             animation: fadeInBg 1.5s cubic-bezier(0.25, 1, 0.5, 1) forwards;
             pointer-events: none;
-            mix-blend-mode: screen; /* Smoothly blends with underlying colors */
+            
         }
 
         @keyframes fadeInBg {
@@ -761,7 +761,7 @@
 
         // --- COUNTDOWN ENGINE ---
         const termTarget = new Date("January 17, 2027 13:00:00").getTime();
-        const examTarget = new Date("December 1, 2026 10:00:00").getTime();
+        const examTarget = new Date("December 9, 2026 10:00:00").getTime();
 
         function updateTimers() {
             const now = new Date().getTime();
@@ -786,7 +786,7 @@
                 let titleNode = document.getElementById("s-title");
                 let containerNode = document.getElementById("s-container");
                 if (titleNode) titleNode.style.display = "none";
-                if (containerNode) containerNode.innerHTML = "<span style='color: #ef4444; font-weight: 800; font-size: 1.05rem; text-shadow: 0px 2px 8px rgba(0,0,0,0.5);'>ف شوااال？？؟</span>";
+                if (containerNode) containerNode.innerHTML = "<span style='color: #ef4444; font-weight: 800; font-size: 1.05rem; text-shadow: 0px 2px 8px rgba(0,0,0,0.5);'>ف شوااال؟؟</span>";
             }
         }
         setInterval(updateTimers, 1000);
