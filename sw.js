@@ -1,4 +1,4 @@
-const CACHE_NAME = 'timer-app-cache-v80';
+const CACHE_NAME = 'timer-app-cache-v90';
 
 // Install Event
 self.addEventListener('install', () => {
